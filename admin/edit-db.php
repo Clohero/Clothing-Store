@@ -3,7 +3,7 @@ require "../connect-db.php";
 
 if (!$conn) echo 'lol';
 
-print_r($_POST);
+// print_r($_POST);
 
 $id_item = $_POST['id'] ?? "";
 $name = $_POST['name'] ?? "";

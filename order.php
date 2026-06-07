@@ -6,7 +6,7 @@ require "connect-db.php";
 $email = $_SESSION['user'];
 $selected_items = $_POST['items'] ?? null;
 
-if (empty($selected_items)) {
+if (!empty($selected_items)) {
     echo "<script>
         alert('Вы не выбрали товар');
         window.location.href = 'basket.php';

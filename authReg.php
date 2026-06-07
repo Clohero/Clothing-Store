@@ -113,7 +113,7 @@ if (!$conn) {
                         <div class="from_for_gap">
                             <div class="form_input_box">
                                 <label for="email" class="from-label">Email адрес:</label>
-                                <input type="email" class="form-control" id="email" name="email" placeholder=""
+                                <input type="email" class="form-control" id="login-email" name="email" placeholder=""
                                     required>
                             </div>
                             <div class="form_input_box">
@@ -140,7 +140,7 @@ if (!$conn) {
                         <div class="from_for_gap">
                             <div class="form_input_box">
                                 <label for="emailForm" class="from-label">Email адрес:</label>
-                                <input type="email" class="form-control" id="email" name="emailForm" required>
+                                <input type="email" class="form-control" id="reg-email" name="emailForm" required>
                             </div>
                             <div class="form_input_box">
                                 <label for="password" class="from-label">Пароль:</label>
@@ -169,7 +169,7 @@ if (!$conn) {
                 <form action="email.php" method="POST" class="modal-form">
                     <div class="form_input_box">
                         <label for="email" class="from-label">Email адрес:</label>
-                        <input type="email" class="form-control" id="email" name="email" required>
+                        <input type="email" class="form-control" id="lol-email" name="email" required>
                     </div>
                     <button type="submit" class="btn3">отправить</button>
                 </form>
