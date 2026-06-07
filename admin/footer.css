@@ -1,0 +1,150 @@
+footer {
+    height: 50vh;
+    background-color: #000;
+    /* transform: translateY(-300px); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer_columns_all {
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+}
+
+.footer_column {
+    display: flex;
+    flex-direction: column;
+    /* gap: 60px 0; */
+    justify-content: space-between;
+}
+
+.footer_column_text {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    >div:first-child {
+        font-family: RF Dewi Expended;
+        color: #fff;
+        font-size: 17px;
+        text-transform: uppercase;
+    }
+}
+
+.footer_column_text_elem {
+    color: #DCDCE0;
+    font-size: 14px;
+}
+
+.footer_column_image {
+    height: 40px;
+    width: 100px;
+}
+
+.footer_column_image_ready {
+    height: 25px;
+    width: 140px;
+}
+
+.footer_column_text_elem_email {
+    color: #DCDCE0;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.footer_column_text_elem_phone {
+    color: #fff;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer_column_text_elem_version_2 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    >div:first-child {
+        font-family: RF Dewi Expended;
+        color: #fff;
+        font-size: 14px;
+        text-transform: uppercase;
+    }
+}
+
+.icon_app_all {
+    display: flex;
+    gap: 10px;
+}
+
+.icon_app {
+    height: 30px;
+    width: 30px;
+}
+
+
+.footer_column_text_last {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    >div:first-child {
+        font-family: RF Dewi Expended;
+        color: #fff;
+        font-size: 17px;
+        text-transform: uppercase;
+    }
+}
+
+.import_email {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer_column_text_elem_news {
+    color: #fff;
+    font-size: 17px;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+.your_email_full {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.your_email_and_next {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.your_email {
+    opacity: 60%;
+}
+
+.email_line {
+    height: 1px;
+    background-color: #fff;
+    opacity: 40%;
+}
+
+.footer_column_text_elem_subscribe {
+    flex-wrap: nowrap;
+    opacity: 40%;
+    color: #fff;
+    font-size: 16px;
+}
+
+.elem_politic_all {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.elem_politic {
+    color: #707076;
+}

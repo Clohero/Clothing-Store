@@ -1,0 +1,754 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* outline: 1px red solid; */
+}
+
+
+
+@font-face {
+    font-family: RF Dewi Expended;
+    src: url(../fonts/RFDewiExpanded-Black.ttf);
+}
+
+.header_menu {
+    height: 10vh;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container_header {
+    height: 100%;
+    width: 77vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-box {
+    width: 50vw;
+}
+
+
+.category-select {
+    font-family: RF Dewi Expended;
+    text-transform: uppercase;
+    appearance: none;
+    background-image: url("../image/Arrow 1(2).png");
+    background-repeat: no-repeat;
+    background-position: right 8% center;
+    background-size: 8px;
+}
+
+/* Убираем синий контур при клике */
+.category-select:focus {
+    outline: none;
+    border-color: #ccc;
+}
+
+
+
+.menu_icon {
+    display: flex;
+    align-items: center;
+}
+
+.count-basket {
+    display: flex;
+    text-decoration: none;
+}
+
+.count-num {
+    background-color: #49D0FF;
+    height: 20px;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+
+
+.search{
+    border: 1px #ffffff2a solid;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-radius: 30px;
+}
+.search-input{
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+
+    flex: 1;
+    font-size: 14px;
+
+    background-color: #000;
+    background: transparent;
+    
+    color: #ffffffb9;
+
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+}
+.search-input::placeholder {
+    color: #888;
+}
+
+.search-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-button img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.7;
+}
+
+.search-button img:hover {
+    opacity: 1;
+}
+.check {
+    height: 7px;
+}
+
+.menu_icon {
+    display: flex;
+    gap: 5px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    height: 17px;
+    gap: 20px;
+}
+
+
+main {
+    display: flex;
+    
+    flex-direction: column;
+    align-items: center;
+}
+
+.container_main {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.text_start {
+    display: flex;
+    gap: 10px;
+    height: 60px;
+    align-items: center;
+}
+
+.text_main {
+    color: #8C8F96;
+}
+
+.text_mid {
+    color: #8C8F96;
+}
+
+
+.container_parametr_and_content {
+    /* background-color: #8C8F96; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.left_parametrs {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+.right_contents {
+    width: 72%;
+    display: flex;
+    flex-direction: column;
+}
+
+.box {
+    padding: 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    border-radius: 5px;
+    border: 1px solid #E6E7EB;
+    width: 100%;
+    cursor: pointer;
+}
+
+
+
+
+
+.elem-general-and-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.elem-title.general {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: RF Dewi Expended;
+}
+
+.elem-title {
+    font-size: 14px;
+}
+
+
+
+
+/* .box-filter-price {
+    padding: 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    border-radius: 5px;
+    border: 1px solid #E6E7EB;
+} */
+
+.price {
+    width: 100%;
+}
+
+.inputs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.inputs span {
+    color: #565965;
+}
+
+.inputs input {
+    border: none;
+    background-color: #F8FAFB;
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+    color: #67708A;
+}
+
+.slider {
+    position: relative;
+    height: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.track {
+    position: absolute;
+    height: 4px;
+    background: #ddd;
+    width: 100%;
+    top: 8px;
+}
+
+.range {
+    position: absolute;
+    height: 4px;
+    background: #49D0FF;
+    top: 8px;
+}
+
+.slider input[type="range"] {
+    position: absolute;
+    width: 100%;
+    appearance: none;
+    background: none;
+    pointer-events: none;
+}
+
+.slider input::-webkit-slider-thumb {
+    appearance: none;
+    pointer-events: auto;
+    width: 16px;
+    height: 16px;
+    background: #FFFFFF;
+    border: 1px solid #DEE3E9;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+
+
+
+/* .box-sizes{
+    padding: 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    border-radius: 5px;
+    border: 1px solid #E6E7EB;
+} */
+
+.eu_sizes {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+.grid_container {
+    display: flex;
+    justify-content: start;
+}
+
+.size-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 75px);
+    gap: 15px 10px;
+    /* background-color: #ccc; */
+    /* width: 70%; */
+    /* height: 70%; */
+    /* margin: 20px auto; */
+    /* border: 2px solid #333; */
+}
+
+/* Карточка одного размера (содержит сам размер и цену) */
+.size-card {
+    background-color: white;
+    width: 80px;
+    height: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: #EFEFEF 1px solid;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+.size-card:hover {
+    background-color: #49D0FF;
+    border: none;
+    color: #fff;
+}
+
+#PriceFilter{
+    display: none;
+}
+#PriceFilter.open{
+    display: block;
+}
+
+#sizeGridWrapper {
+    display: none;
+}
+.openArrow{
+    rotate: 180deg;
+}
+#sizeGridWrapper.open {
+    display: block;
+}
+
+#brandList {
+    display: none;
+}
+#brandList.open {
+    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+#modelList{
+    display: none;
+}
+#modelList.open{
+    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+#sizeGridWrapperColor{
+    display: none;
+}
+#sizeGridWrapperColor.open{
+    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+
+.box-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+}
+
+
+
+.box-container-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox {
+    /* appearance: none; */
+    width: 20px;
+    height: 20px;
+    /* background: #dadada; */
+    /* border-radius: 3px; */
+    /* border: none; */
+}
+/* .checkbox::after {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #5f5f5f;
+    border: 3px;
+    border: none;
+} */
+
+.text-checbox {
+    font-size: 16px;
+}
+
+
+.grid_container-color {
+    display: flex;
+    justify-content: start;
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 75px);
+    gap: 15px 17px;
+    /* background-color: #ccc; */
+    /* width: 70%; */
+    /* height: 70%; */
+    /* margin: 20px auto; */
+    /* border: 2px solid #333; */
+}
+
+/* Карточка одного размера (содержит сам размер и цену) */
+.color-card {
+    background-color: white;
+    width: 80px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+}
+.color-card:hover{
+    background-color: #49D0FF;
+    color: #fff;
+}
+
+
+
+/* Сам размер */
+
+.color-value p{
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.color-el#gray{
+    height: 27px;
+    width: 27px;
+    background-color: #CCCCCC;
+    border-radius: 100%;
+}
+.color-el#white{
+    height: 27px;
+    width: 27px;
+    background-color: #FAFAFA;
+    border-radius: 100%;
+}
+.color-el#blue1{
+    height: 27px;
+    width: 27px;
+    background-color: #0000FF;
+    border-radius: 100%;
+}
+.color-el#blue2{
+    height: 27px;
+    width: 27px;
+    background-color: #6ECFFF;
+    border-radius: 100%;
+}
+.color-el#yellow{
+    height: 27px;
+    width: 27px;
+    background-color: #FFFF00;
+    border-radius: 100%;
+}
+.color-el#green{
+    height: 27px;
+    width: 27px;
+    background-color: #008000;
+    border-radius: 100%;
+}
+.color-el#brown{
+    height: 27px;
+    width: 27px;
+    background-color: #754C24;
+    border-radius: 100%;
+}
+.color-el#red{
+    height: 27px;
+    width: 27px;
+    background-color: #FF0000;
+    border-radius: 100%;
+}
+.color-el#orange{
+    height: 27px;
+    width: 27px;
+    background-color: #FFA500;
+    border-radius: 100%;
+}
+.color-el#beige{
+    height: 27px;
+    width: 27px;
+    background-color: #CEB593;
+    border-radius: 100%;
+}
+.color-el#burgundy{
+    height: 27px;
+    width: 27px;
+    background-color: #800020;
+    border-radius: 100%;
+}
+.color-el#cream{
+    height: 27px;
+    width: 27px;
+    background-color: #FFFDD0;
+    border-radius: 100%;
+}
+.color-el#milked{
+    height: 27px;
+    width: 27px;
+    background-color: #DCD9CD;
+    border-radius: 100%;
+}
+.color-el#violet{
+    height: 27px;
+    width: 27px;
+    background-color: #EE82EE;
+    border-radius: 100%;
+}
+.color-el#black{
+    height: 27px;
+    width: 27px;
+    background-color: #000000;
+    border-radius: 100%;
+}
+.color-el#pink{
+    height: 27px;
+    width: 27px;
+    background-color: #FFC0CB;
+    border-radius: 100%;
+}
+
+.box.button{
+    padding: 0;
+}
+.btn.drop{
+    padding: 5% 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border: 1px solid #E6E7EB;
+    cursor: pointer;
+}
+.elem-title.general.drop-text{
+    font-size: 10px ;
+}
+.cross-and-drop{
+    text-decoration: none;
+    color: #000;
+    display: flex;
+    width: 85%;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+}
+
+
+
+.box.sport-clothing{
+    background-image: url(portrait-young-man-with-athlete-body-wears-casual-grey-clothes\ 2.png);
+    height: 73vh;
+    padding: 10% 12%;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+.text-sport{
+    color: #fff;
+    font-size: 25px;
+    font-weight: 900;
+}
+.sport-ref{
+    display: flex;
+    flex-direction: column;
+    width: 27%;
+    text-decoration: none;
+    gap: 3px;
+}
+.sport-ref-text{
+    font-size: 13px;
+    color: #fff;
+    font-weight: 700;
+    
+}
+.line-ref{
+    height: 1px;
+    background-color: #fff;
+    /* flex: 1; */
+}
+
+
+
+
+
+.right_contents{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+.title-and-sort{
+    display: flex;
+    justify-content: space-between;
+}
+.title-product{
+    font-family: RF Dewi Expended;
+    font-size: 30px;
+}
+.count{
+    color: #8C8F96;
+    font-size: 13px;
+}
+.sort{
+    display: flex;
+    text-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+}
+.sort p:first-child{
+    color: #6D6D6D;
+}
+.sort-select{
+    border: none;
+    font-size: 16px;
+}
+.sort-select:hover{
+    border-color: #888;
+}
+
+
+
+
+.contents_catalog {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 100%;
+    gap: 50px 5%;
+}
+
+.content_image {
+    display: flex;
+    flex-direction: column;
+
+    img:first-child {
+        align-self: flex-end;
+    }
+}
+
+.catalog_card {
+    text-decoration: none;
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    gap: 5px 0;
+}
+
+.star_image {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+}
+
+
+.name_shoes {
+    color: #000;
+    font-weight: 600;
+    font-size: 15px;
+    font-family: RF Dewi Expended;
+}
+
+.cost_shoes {
+    font-weight: 400;
+    font-size: 14px;
+    color: #3C3C3C;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.pagination-number{
+    height: 20vh;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.pagination-number-box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.numbers{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    >div {
+        height: 45px;
+        width: 45px;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}}

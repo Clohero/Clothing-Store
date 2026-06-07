@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* color: #000; */
+}
+
+@font-face {
+    font-family: RF Dewi Expended;
+    src: url(../fonts/RFDewiExpanded-Black.ttf);
+}
+
+a{
+    text-decoration: none;
+    
+}
+
+body{
+    background-color: #dcdcdc;
+}
+main{
+    margin: 7vh 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container_admin-panel{
+    width: 90%;
+    min-height: 85vh;
+    background-color: #202020;
+    border-radius: 30px;
+    display: flex;
+
+    transition: 0.3s ease;
+}
+.container_admin-panel:hover{
+    box-shadow: 0px 0px 30px 10px hsla(0, 0%, 0%, 0.2);
+}
+
+
+.title-admin-panel{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+.box-item{
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+}
+
+.menu-cont{
+    width: 30%;
+    min-height: 100%;
+    background-color: #ffffff;
+    border-radius: 30px 0 0 30px;
+    border-right: 1px #c0c0c0 solid;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+
+    transition: 0.3s ease;
+}
+.menu-cont:hover{
+    background-color: #ebebeb;
+    h1{
+        background-color: #0077ff4a;
+    }
+}
+
+.title-menu{
+    font-family: RF Dewi Expended;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 12vh;
+    >h1{
+        background-color: #d5d5d54a;
+        padding: 5px 10px;
+        border-radius: 10px;
+
+        transition: 0.3s ease;
+    }
+}
+.panel-elems{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.elems-box{
+    width: 80%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.p-elem,
+.p-elem-active {
+    display: block;
+}
+.p-elem{
+    transition: 0.2s ease;
+}
+.p-elem:hover{
+    padding: 10px;
+    background-color: #0077ff4a;
+    border-radius: 10px;
+    box-shadow: 0px 0px 30px 5px hsla(204, 100%, 32%, 0.2);
+}
+.p-elem-active{
+    padding: 10px;
+    background-color: #0077ff4a;
+    border-radius: 10px;
+    box-shadow: 0px 0px 30px 5px hsla(204, 100%, 32%, 0.2);
+}
+.hs{
+    color: #000;
+    font-family: RF Dewi Expended;
+}
+
+
+.interface-cont{
+    padding: 5vh;
+    width: 70%;
+    min-height: 100%;
+    background-color: #fff;
+    border-radius: 0 30px 30px 0;
+
+    transition: 0.2s ease;
+}
+.interface-cont:hover{
+    background-color: #ebebeb;
+}
+
+
+.interface-cont h1 {
+    font-family: RF Dewi Expended;
+    font-size: 28px;
+}
+
+.title-interface {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.table {
+    font-family: RF Dewi Expended;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f8f8f8;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table .thead {
+    background-color: #eaeaea;
+}
+
+.table th {
+    padding: 15px 10px;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+}
+
+.table td,
+.table th {
+    border-bottom: 1px solid #ddd;
+}
+
+/* .table .tbody tr {
+    transition: 0.2s ease;
+} */
+
+.table .tbody th {
+    /* padding: 15px; */
+    font-size: 20px;
+    color: #c30000;
+    /* font-weight: normal; */
+}
+
+.btn-admin {
+    padding: 8px 14px;
+    background-color: #0077ff4a;
+    border-radius: 8px;
+    color: #000;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.btn-admin:hover {
+    background-color: #0077ff;
+    color: #fff;
+}
+
+.contents_catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.catalog_card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    transition: 0.2s ease;
+}
+
+.catalog_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.content_image {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content_image img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.name_shoes {
+    font-family: RF Dewi Expended;
+    color: #000;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.cost_shoes {
+    font-family: RF Dewi Expended;
+    font-size: 13px;
+    color: #555;
+    
+}
+.cost_shoes.red{
+    color: #c30000;
+}
+.cost_shoes.green{
+    color: #008000;
+}
+
+.interface-cont > div {
+    animation: fadeIn 0.3s ease;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18vw;
+    height: 60px;
+    background-color: #000;
+    border-radius: 5px;
+    border: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 750;
+    gap: 15px;
+    cursor: pointer;
+}
+
+
+.table th.red {
+    color: #c30000;
+}
+
+.table th.green {
+    color: #008000;
+}
