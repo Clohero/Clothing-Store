@@ -5,7 +5,7 @@ require "../connect-db.php";
 $id_item = isset($_GET['id_item']) ? $_GET['id_item'] : 0;
 $user = isset($_SESSION['user']) ? $_SESSION['user'] : "";
 
-$product = mysqli_query($conn, "SELECT id_item, name_item, img_item, price_item FROM Item WHERE id_item = $id_item");
+$product = mysqli_query($conn, "SELECT id_item, name_item, img_item, price_item, status_item FROM Item WHERE id_item = $id_item");
 
 $user_id = null;
 
@@ -18,7 +18,7 @@ $item = mysqli_fetch_assoc($product);
 
 $basket = mysqli_query($conn, "SELECT * FROM Basket WHERE id_item = $id_item AND id_user = " . ($user_id['id_user'] ?? 0));
 $item_busket = mysqli_num_rows($basket);
-
+// print_r($item['status_item']);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -62,19 +62,23 @@ $item_busket = mysqli_num_rows($basket);
                         <input type="hidden" name="product_id" value="<?= $item['id_item'] ?>">
 
                     </div>
-                    <a href="edit.php?id_item=<?= $item['id_item'] ?>" 
-                        type="submit" 
-                        class="btn_trash">
-                            <p style="font-family: RF Dewi Expended;">Реадктировать</p>
-                            <img src="../image/Vector (Stroke2).png" alt="" class="stroke">
+                    <a href="edit.php?id_item=<?= $item['id_item'] ?>" type="submit" class="btn_trash">
+                        <p style="font-family: RF Dewi Expended;">Реадктировать</p>
+                        <img src="../image/Vector (Stroke2).png" alt="" class="stroke">
                     </a>
-                    <a href="delete-item.php?id_item=<?= $item['id_item'] ?>" 
-                        onclick="return confirm('Вы уверены, что хотите удалить этот товар?');"
-                        type="submit" 
-                        class="btn_trash">
+                    <?php if ($item['status_item'] == 'Активен') { ?>
+                        <a href="delete-item.php?id_item=<?= $item['id_item'] ?>"
+                            onclick="return confirm('Вы уверены, что хотите удалить этот товар?');" type="submit"
+                            class="btn_trash">
                             <p style="font-family: RF Dewi Expended;">Удалить</p>
                             <img src="../image/Vector (Stroke2).png" alt="" class="stroke">
-                    </a>
+                        </a>
+                    <?php } else { ?>
+                        <a href="vostan_item.php?id_item=<?= $item['id_item'] ?>" type="submit" class="btn_trash">
+                            <p style="font-family: RF Dewi Expended;">Восстановить</p>
+                            <img src="../image/Vector (Stroke2).png" alt="" class="stroke">
+                        </a>
+                    <?php } ?>
                 </div>
             </div>
         </div>

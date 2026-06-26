@@ -127,8 +127,9 @@ $category_list = mysqli_fetch_all($category, MYSQLI_ASSOC);
                                                 <th scope="col"><a class="btn-admin"
                                                         onclick="return confirm('Вы уверены, что хотите заблокировать этот аккаунт?');"
                                                         href="delete-user-db.php?id_user=<?= $elem['id_user'] ?>">Заблокировать</a></th>
-                                            <?php else: ?>
-                                                <th scope="col"></th>
+                                            <?php elseif($elem['status_user'] == 'Удален'): ?>
+                                                <th scope="col"><a class="btn-admin"
+                                                        href="vostan-user-db.php?id_user=<?= $elem['id_user'] ?>">Восстановить</a></th>
                                             <?php endif; ?>
                                         </tr>
                                     <?php endforeach; ?>
@@ -151,18 +152,31 @@ $category_list = mysqli_fetch_all($category, MYSQLI_ASSOC);
                                         <th scope="col gen-tab">id</th>
                                         <th scope="col gen-tab">id пользователя</th>
                                         <th scope="col gen-tab">Цена</th>
-                                        <th scope="col gen-tab">Дата и время</th>
                                         <th scope="col gen-tab">Статус</th>
                                         <th scope="col gen-tab"></th>
+                                        <th>товары</th>
                                     </tr>
                                 </div>
                                 <div class="tbody">
-                                    <?php foreach ($order_list as $elem): ?>
+                                    <?php foreach ($order_list as $elem): 
+                                    $id_order = $elem['id_order'];
+                                    
+                                        $sql_item_orderr = mysqli_query($conn, "SELECT item.id_item, item.name_item FROM item_order 
+                                                                                JOIN item on item_order.id_item = item.id_item
+                                                                                WHERE id_order = $id_order");
+                                        $order_items = mysqli_fetch_all($sql_item_orderr, MYSQLI_ASSOC);
+
+                                        
+
+
+                                        
+                                        
+                                    
+                                        ?>
                                         <tr>
                                             <th scope="col"><?= $elem['id_order'] ?></th>
                                             <th scope="col"><?= $elem['id_user'] ?></th>
                                             <th scope="col"><?= $elem['total_price'] ?></th>
-                                            <th scope="col"><?= $elem['create_date'] ?></th>
                                             <?php if ($elem['status'] == 'processing'): ?>
                                                 <th scope="col">обработка</th>
                                             <?php elseif ($elem['status'] == 'approved'): ?>
@@ -185,10 +199,20 @@ $category_list = mysqli_fetch_all($category, MYSQLI_ASSOC);
                                                     <!-- <a class="btn-admin" href="">Изменить</a> -->
                                                 <?php endif; ?>
                                             </th>
+                                            <th>
+                                                <?php 
+                                                foreach($order_items as $itemm){
+                                                    $ii = $itemm['name_item'];
+                                                    echo("$ii /");
+                                                }
+                                                ?>
+                                            </th>
                                         </tr>
+                                        
                                     <?php endforeach; ?>
                                 </div>
                             </table>
+                            
                         </div>
                         <?php
                         break;
@@ -223,8 +247,9 @@ $category_list = mysqli_fetch_all($category, MYSQLI_ASSOC);
                                                 <th scope="col"><a class="btn-admin"
                                                         onclick="return confirm('Вы уверены, что хотите заблокировать эту категорию?');"
                                                         href="delete-category.php?id_category=<?= $elem['id_category'] ?>">Заблокировать</a></th>
-                                            <?php else: ?>
-                                                <th scope="col"></th>
+                                            <?php elseif($elem['status_category'] == 'Удален'): ?>
+                                                <th scope="col"><a class="btn-admin"
+                                                        href="vostan-category.php?id_category=<?= $elem['id_category'] ?>">Восстановить</a></th>
                                             <?php endif; ?>
                                         </tr>
                                     <?php endforeach; ?>
